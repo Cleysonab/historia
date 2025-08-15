@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História de Amor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela inicial -->
+    <div id="intro-screen" class="screen active">
+        <div class="intro-content">
+            <div class="date-header">08 de Janeiro de 2025</div>
+            <div class="intro-message fade-in">
+                Alguns encontros mudam nossas vidas para sempre...
+            </div>
+            <div class="intro-message-2 fade-in-delay">
+                Cada momento ao seu lado é uma memória eterna...
+            </div>
+            <button id="enter-btn" class="enter-button">
+                Deslize para viver nossa história
+            </button>
+        </div>
+    </div>
+
+    <!-- Tela principal -->
+    <div id="main-screen" class="screen">
+        <div class="solar-system">
+            <div class="sun"></div>
+            <div class="earth-orbit">
+                <div class="earth"></div>
+            </div>
+        </div>
+
+        <div class="counter-section">
+            <div class="time-counter">
+                <div class="time-unit">
+                    <span id="days">0</span>
+                    <label>Dias</label>
+                </div>
+                <div class="time-unit">
+                    <span id="hours">0</span>
+                    <label>Horas</label>
+                </div>
+                <div class="time-unit">
+                    <span id="minutes">0</span>
+                    <label>Minutos</label>
+                </div>
+                <div class="time-unit">
+                    <span id="seconds">0</span>
+                    <label>Segundos</label>
+                </div>
+            </div>
+            <div class="orbit-counter">
+                <span id="orbits">0</span> voltas ao redor do sol
+            </div>
+        </div>
+
+        <div class="content-section">
+            <div class="music-section">
+                <p>Que tal dar play na música que me faz reviver nossa história?</p>
+                <a href="https://music.youtube.com/watch?v=YYYsUhgmQKo" target="_blank" class="music-link">
+                    🎵 Tocar Nossa Música
+                </a>
+            </div>
+
+            <div class="story-section">
+                <p class="story-text">Nossa história começou na mesa de um bar e foi ali que o tesouro começou a brotar</p>
+                
+                <p class="story-text">Aquela noite nos pegamos no banheiro e o fogo foi intenso</p>
+                
+                <div class="sign-section">
+                    <div class="capricorn-sign">♑</div>
+                    <p>O signo de Capricórnio</p>
+                    <p class="sign-details">Elemento terra / Regente em Saturno</p>
+                </div>
+
+                <div class="chapters">
+                    <div class="chapter">
+                        <h3>Capítulo 1 - Nossa Primeira Aventura!</h3>
+                        <p>Motel</p>
+                    </div>
+                    
+                    <div class="chapter">
+                        <h3>Capítulo 2 - Nossa Segunda Aventura!</h3>
+                        <p>Transa no carro</p>
+                    </div>
+                </div>
+
+                <p class="story-continues">Nossa história continua...</p>
+                
+                <button id="love-btn" class="love-button">❤️ Te Amo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Container para corações -->
+    <div id="hearts-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
